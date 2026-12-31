@@ -98,8 +98,8 @@
     },
     {
       "code": "1.1.3.2.1",
-      "name": "cloudy-u-desktop",
-      "url": "https://github.com/diegonmarcos/cloudy-u-desktop",
+      "name": "cloud-me-pub-stack",
+      "url": "https://github.com/diegonmarcos/cloud-me-pub-stack",
       "visibility": "public",
       "kind": "repo",
       "description": "penguins does have wings, but those are divers and swimmers!"
